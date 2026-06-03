@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content=
+    "width=device-width,
+    initial-scale=1.0"
+  >
+
+  <title>
+    RailGo Auth
+  </title>
+
+  <link
+    rel="stylesheet"
+    href="css/style.css"
+  >
+
+  <link
+    rel="stylesheet"
+    href="css/components.css"
+  >
+
+  <link
+    rel="stylesheet"
+    href="css/auth.css"
+  >
+
+</head>
+
+<body>
+
+  <main class="container auth-page">
+
+    <!-- LOGO -->
+    <div class="auth-brand">
+
+      <div class="brand-logo glass-card">
+        🚆
+      </div>
+
+      <h1>
+        Welcome to
+        <span>RailGo</span>
+      </h1>
+
+      <p>
+        Smart railway booking
+        experience
+      </p>
+
+    </div>
+
+    <!-- AUTH CARD -->
+    <section
+      class="auth-card glass-card"
+    >
+
+      <!-- TOGGLE -->
+      <div class="auth-toggle">
+
+        <div
+          class="toggle-slider"
+        ></div>
+
+        <button
+          id="loginToggle"
+          class=
+          "toggle-btn active"
+        >
+          Login
+        </button>
+
+        <button
+          id="signupToggle"
+          class=
+          "toggle-btn"
+        >
+          Sign Up
+        </button>
+
+      </div>
+
+      <!-- FORM -->
+      <form id="authForm">
+
+        <!-- NAME -->
+        <div
+          class=
+          "input-group signup-field hidden"
+        >
+          <label
+            class=
+            "input-label"
+          >
+            Full Name
+          </label>
+
+          <input
+            type="text"
+            class=
+            "input-field"
+            placeholder=
+            "Enter full name"
+          >
+        </div>
+
+        <!-- EMAIL -->
+        <div class="input-group">
+
+          <label
+            class=
+            "input-label"
+          >
+            Email
+          </label>
+
+          <input
+            type="email"
+            class=
+            "input-field"
+            placeholder=
+            "Enter email"
+            required
+          >
+
+        </div>
+
+        <!-- PASSWORD -->
+        <div class="input-group">
+
+          <label
+            class=
+            "input-label"
+          >
+            Password
+          </label>
+
+          <input
+            type="password"
+            class=
+            "input-field"
+            placeholder=
+            "Enter password"
+            required
+          >
+
+        </div>
+
+        <!-- CONFIRM -->
+        <div
+          class=
+          "input-group signup-field hidden"
+        >
+          <label
+            class=
+            "input-label"
+          >
+            Confirm Password
+          </label>
+
+          <input
+            type="password"
+            class=
+            "input-field"
+            placeholder=
+            "Confirm password"
+          >
+        </div>
+
+        <!-- BUTTON -->
+        <button
+          id="submitBtn"
+          class=
+          "btn btn-primary"
+          type="submit"
+        >
+          Login
+        </button>
+
+      </form>
+
+    </section>
+
+  </main>
+
+  <script
+    src="js/auth.js"
+  ></script>
+
+</body>
+</html>

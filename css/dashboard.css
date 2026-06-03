@@ -1,0 +1,239 @@
+/* =========================
+   PAGE
+========================= */
+
+.dashboard-page{
+  max-width:1200px;
+
+  margin:auto;
+
+  padding:
+    20px 20px 120px;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+.dashboard-header{
+  display:flex;
+
+  justify-content:
+    space-between;
+
+  align-items:center;
+
+  margin-bottom:24px;
+}
+
+.welcome-text{
+  color:
+    var(--text-light);
+
+  font-size:.95rem;
+}
+
+.dashboard-header h2{
+  font-size:1.7rem;
+
+  font-weight:700;
+}
+
+/* =========================
+   HERO CARD
+========================= */
+
+.hero-card{
+  padding:28px;
+
+  margin-bottom:22px;
+
+  background:
+    linear-gradient(
+      135deg,
+      rgba(37,99,235,.95),
+      rgba(29,78,216,.92)
+    );
+
+  color:white;
+
+  border:none;
+}
+
+.hero-card .badge{
+  background:
+    rgba(255,255,255,.18);
+
+  color:white;
+}
+
+.hero-card h1{
+  margin-top:18px;
+
+  font-size:2rem;
+
+  font-weight:800;
+
+  line-height:1.3;
+}
+
+.hero-card p{
+  margin-top:12px;
+
+  opacity:.9;
+
+  line-height:1.5;
+}
+
+/* =========================
+   SEARCH CARD
+========================= */
+
+.search-card{
+  padding:24px;
+
+  margin-bottom:26px;
+}
+
+.search-card h3{
+  margin-bottom:20px;
+
+  font-size:1.2rem;
+}
+
+/* =========================
+   QUICK SECTION
+========================= */
+
+.quick-section h3{
+  margin-bottom:18px;
+}
+
+.quick-grid{
+  display:grid;
+
+  grid-template-columns:
+    repeat(2,1fr);
+
+  gap:16px;
+}
+
+.quick-card{
+  padding:26px 16px;
+
+  text-align:center;
+
+  display:flex;
+  flex-direction:column;
+
+  align-items:center;
+
+  gap:12px;
+
+  font-size:1.8rem;
+
+  transition:
+    var(--transition);
+}
+
+.quick-card span{
+  font-size:.92rem;
+
+  font-weight:600;
+}
+
+.quick-card:active{
+  transform:
+    scale(.97);
+}
+
+/* =========================
+   BOTTOM NAV
+========================= */
+
+.bottom-nav{
+  position:fixed;
+
+  left:50%;
+  bottom:18px;
+
+  transform:
+    translateX(-50%);
+
+  width:
+    min(92%,520px);
+
+  display:flex;
+
+  justify-content:
+    space-around;
+
+  align-items:center;
+
+  padding:16px;
+
+  border-radius:
+    32px;
+
+  z-index:999;
+}
+
+.nav-item{
+  display:flex;
+
+  flex-direction:column;
+
+  align-items:center;
+
+  gap:6px;
+
+  color:
+    var(--text-light);
+
+  font-size:.85rem;
+
+  font-weight:500;
+}
+
+.nav-item.active{
+  color:
+    var(--primary);
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(min-width:768px){
+
+  .dashboard-page{
+
+    display:grid;
+
+    grid-template-columns:
+      1fr 1fr;
+
+    gap:24px;
+  }
+
+  .dashboard-header{
+    grid-column:
+      1/-1;
+  }
+
+  .quick-section{
+    grid-column:
+      1/-1;
+  }
+}
+
+@media(min-width:1024px){
+
+  .dashboard-page{
+    max-width:1150px;
+  }
+
+  .hero-card h1{
+    font-size:2.4rem;
+  }
+}
